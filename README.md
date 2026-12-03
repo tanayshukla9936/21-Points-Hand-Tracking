@@ -60,7 +60,7 @@ Press Q to exit the application.
 
 ## 👨‍💻 Author
 
-Tanay Shukla
+**Tanay Shukla**
 
 ## ⭐ Acknowledgements
 - OpenCV
